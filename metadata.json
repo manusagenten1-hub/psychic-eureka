@@ -1,0 +1,6 @@
+{
+  "name": "MR Empreiteira e Construções",
+  "description": "Site institucional voltado para captação de leads e demonstração de portfólio de construção civil e reformas de alto nível.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
